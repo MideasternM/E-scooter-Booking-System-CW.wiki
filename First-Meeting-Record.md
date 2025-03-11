@@ -4,7 +4,7 @@
 2025-02-07
 
 ## Attendees
-- **Chang Qu**
+- **Chang Qu** (@T5unam101)
 - **Shuyu Cao** (@MideasternM)
 - **Minxin Chen**
 - **Minhao Gao**
