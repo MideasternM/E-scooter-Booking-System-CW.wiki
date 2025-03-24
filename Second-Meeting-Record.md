@@ -1,7 +1,7 @@
 # Second Meeting Record
 
 ## Date
-2025-03-25
+2025-03-21
 
 ## Attendees
 - **Chang Qu** (@T5unam101)
