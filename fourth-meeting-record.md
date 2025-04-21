@@ -64,11 +64,11 @@
 
 | # | Action Item                                                                                                | Assignee(s)          | Deadline        |
 | :- | :--------------------------------------------------------------------------------------------------------- | :------------------- | :-------------- |
-| 1 | Prioritize and address critical bugs identified for completed Sprint 3 features.                           | [All Developers]     | [e.g., End Week 1] |
-| 2 | Define detailed End-to-End test plan for Sprint 4 covering core user & admin flows.                         | [Assignee: Minxin Chen?] | [e.g., Start Week 1] |
-| 3 | Lead final review and update effort for all required Wiki documentation sections based on assessment criteria. | [Assignee: Name?]    | [e.g., Mid-Sprint 4] |
-| 4 | Prepare and document final build/run instructions for local deployment.                                    | [Assignee: Name?]    | [e.g., Mid-Sprint 4] |
-| 5 | Draft initial structure and assign roles/sections for the final product demonstration.                     | [All Team Members]   | [e.g., End Week 1] |
+| 1 | Prioritize and address critical bugs identified for completed Sprint 3 features.                           | [All Developers]     | [ End Week 1] |
+| 2 | Define detailed End-to-End test plan for Sprint 4 covering core user & admin flows.                         | [Assignee: Minxin Chen?] | [ Start Week 1] |
+| 3 | Lead final review and update effort for all required Wiki documentation sections based on assessment criteria. | [Assignee: Name?]    | [ Mid-Sprint 4] |
+| 4 | Prepare and document final build/run instructions for local deployment.                                    | [Assignee: Name?]    | [Mid-Sprint 4] |
+| 5 | Draft initial structure and assign roles/sections for the final product demonstration.                     | [All Team Members]   | [ End Week 1] |
 | 6 | Review proposed process improvements from Issue #[Issue #] (e.g., Code Review) and establish concrete steps for Sprint 4. | [Assignee: SM/Lead?] | [e.g., Start Week 1] |
 
 ---
