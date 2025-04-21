@@ -14,7 +14,7 @@
 **Absent:**
 * [None - or list absent members]
 
-**Note Taker:** [Name of Note Taker]
+**Note Taker:** [Minxin c]
 
 ---
 
