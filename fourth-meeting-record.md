@@ -1,15 +1,15 @@
 # Fourth Meeting Record
 
 **Date:** [Date of Meeting  2025-04-18]
-**Time:** [Time of Meeting]
-**Location:** [Location of Meeting -  TXHY]
+**Time:** [915 pm]
+**Location:** [TXHY]
 
 **Attendees:**
-* QuChang ([@GitHubHandle])
-* ChenMinxin ([@GitHubHandle])
-* GaoMinhao ([@GitHubHandle])
-* ChenZhaozhong ([@GitHubHandle])
-* CaoShuyu ([@GitHubHandle])
+* QuChang 
+* ChenMinxin 
+* GaoMinhao 
+* ChenZhaozhong 
+* CaoShuyu 
 
 **Absent:**
 * [None - or list absent members]
